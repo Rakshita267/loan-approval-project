@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loan Approval Prediction</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<nav><a href="/">Home</a><a href="/apply">Apply</a><a href="/dashboard">Dashboard</a><a href="/about">About</a></nav>
+<main>{% block content %}{% endblock %}</main>
+<footer>Student demonstration using synthetic data. This is not a bank decision or financial advice.</footer>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

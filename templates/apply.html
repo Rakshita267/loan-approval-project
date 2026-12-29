@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% block content %}
+<h1>Loan application</h1>
+{% if errors %}<div class="result no">{% for e in errors %}<p>{{ e }}</p>{% endfor %}</div>{% endif %}
+{% if result is not none %}
+<div class="result {{ 'yes' if result else 'no' }}">{{ 'Loan Approved (1)' if result else 'Loan Rejected (0)' }} <small>Model prediction only</small></div>
+{% endif %}
+<form method="post">
+{% for name, options in choices.items() %}
+<label>{{ name.replace('_', ' ') }}
+<select name="{{ name }}">{% for o in options %}
+<option value="{{ o }}" {% if values.get(name) == o %}selected{% endif %}>{% if name == 'Credit_History' %}{{ 'Good' if o == '1' else 'Poor' }}{% else %}{{ o }}{% endif %}</option>{% endfor %}
+</select></label>
+{% endfor %}
+{% for name, (label, low, high) in numbers.items() %}
+<label>{{ label }}<input type="number" step="any" name="{{ name }}" min="{{ low }}" max="{{ high }}" value="{{ values.get(name, '') }}" required></label>
+{% endfor %}
+<button>Predict</button>
+</form>
+{% endblock %}

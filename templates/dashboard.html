@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% block content %}
+<h1>Model performance</h1>
+<p>Selected model: <strong>{{ m.best }}</strong>, chosen by 5-fold cross-validation F0.5 on training data.</p>
+<div class="scroll"><table>
+<tr><th>Model</th><th>CV F0.5</th><th>Accuracy</th><th>Precision</th><th>Recall</th><th>F1</th><th>Confusion matrix<br>TN FP / FN TP</th></tr>
+{% for name, r in m.results.items() %}
+<tr><td>{{ name }}</td>{% for k in ['cv_f05','accuracy','precision','recall','f1'] %}<td>{{ '%.3f'|format(r[k]) }}</td>{% endfor %}
+<td>{{ r.matrix[0][0] }} {{ r.matrix[0][1] }} / {{ r.matrix[1][0] }} {{ r.matrix[1][1] }}</td></tr>
+{% endfor %}
+</table></div>
+<h2>Data insights</h2>
+{% for p in ['distribution','income','credit','education','heatmap'] %}
+<img src="{{ url_for('static', filename='plots/' ~ p ~ '.png') }}" alt="{{ p }} chart">
+{% endfor %}
+{% endblock %}

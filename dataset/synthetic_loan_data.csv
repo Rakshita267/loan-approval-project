@@ -1,0 +1,811 @@
+Loan_ID,Gender,Married,Dependents,Education,Self_Employed,ApplicantIncome,CoapplicantIncome,Loan_Amount_Term,Credit_History,Property_Area,LoanAmount,Loan_Status
+SYN00000,Female,No,3+,Graduate,No,2779.0,0.0,360,1.0,Urban,45.0,Y
+SYN00001,Male,Yes,0,Not Graduate,No,2212.0,2633.0,360,1.0,Semiurban,72.0,Y
+SYN00002,Female,No,1,Not Graduate,No,9194.0,2473.0,360,1.0,Rural,177.0,Y
+SYN00003,Male,Yes,2,Not Graduate,No,15697.0,0.0,360,0.0,Semiurban,486.0,N
+SYN00004,Male,Yes,0,Not Graduate,No,3685.0,3480.0,300,1.0,Rural,267.0,Y
+SYN00005,Female,Yes,0,Graduate,No,2416.0,0.0,240,0.0,Urban,75.0,N
+SYN00006,Female,No,3+,Graduate,Yes,1528.0,1493.0,360,0.0,Rural,116.0,N
+SYN00007,Female,Yes,0,Graduate,Yes,4138.0,0.0,360,1.0,Rural,127.0,Y
+SYN00008,Male,Yes,0,Graduate,Yes,3991.0,3085.0,360,1.0,Semiurban,268.0,Y
+SYN00009,Male,No,0,Not Graduate,Yes,3376.0,0.0,360,1.0,Semiurban,149.0,Y
+SYN00010,Male,Yes,0,Graduate,No,5222.0,2307.0,360,1.0,Semiurban,178.0,Y
+SYN00011,Female,Yes,2,Not Graduate,No,5696.0,2159.0,360,1.0,Rural,120.0,Y
+SYN00012,Male,No,2,Graduate,No,5495.0,506.0,360,0.0,Rural,88.0,N
+SYN00013,Female,Yes,0,Graduate,No,3992.0,0.0,360,1.0,Semiurban,123.0,Y
+SYN00014,Male,Yes,2,Graduate,Yes,2695.0,0.0,360,1.0,Rural,79.0,Y
+SYN00015,Male,No,0,Graduate,No,6522.0,0.0,360,1.0,Semiurban,107.0,Y
+SYN00016,Male,No,0,Graduate,No,4704.0,2261.0,360,1.0,Semiurban,285.0,Y
+SYN00017,Male,Yes,1,Graduate,Yes,7289.0,3515.0,360,0.0,Urban,470.0,N
+SYN00018,Female,Yes,3+,Graduate,No,6940.0,0.0,360,1.0,Semiurban,131.0,Y
+SYN00019,Male,Yes,0,Not Graduate,No,2296.0,1178.0,360,1.0,Rural,60.0,Y
+SYN00020,Female,Yes,0,Graduate,No,2282.0,2351.0,300,0.0,Semiurban,81.0,N
+SYN00021,Male,Yes,0,Graduate,No,3204.0,0.0,360,0.0,Urban,75.0,Y
+SYN00022,,Yes,2,Not Graduate,No,2757.0,1848.0,360,1.0,Semiurban,184.0,Y
+SYN00023,Female,No,0,Graduate,No,6820.0,0.0,360,1.0,Rural,210.0,Y
+SYN00024,Female,No,0,Not Graduate,Yes,5573.0,0.0,360,1.0,Rural,69.0,Y
+SYN00025,Male,Yes,2,Graduate,No,8100.0,652.0,360,1.0,Urban,232.0,Y
+SYN00026,Male,Yes,0,Graduate,No,5700.0,0.0,300,1.0,Urban,75.0,Y
+SYN00027,Male,Yes,0,Graduate,No,5189.0,1995.0,360,1.0,Semiurban,174.0,Y
+SYN00028,Male,No,0,Graduate,No,8517.0,1352.0,360,0.0,Urban,238.0,Y
+SYN00029,Male,Yes,0,Not Graduate,No,5913.0,3134.0,360,1.0,Rural,296.0,Y
+SYN00030,Female,Yes,0,Not Graduate,No,4837.0,3001.0,360,0.0,Semiurban,229.0,N
+SYN00031,Female,Yes,2,Graduate,Yes,9801.0,1951.0,360,0.0,Semiurban,477.0,Y
+SYN00032,Male,Yes,1,Graduate,No,4952.0,0.0,360,,Urban,52.0,Y
+SYN00033,Male,No,1,Graduate,Yes,4015.0,1889.0,360,1.0,Semiurban,219.0,Y
+SYN00034,Male,No,3+,Graduate,No,3075.0,1896.0,180,1.0,Rural,54.0,Y
+SYN00035,Male,Yes,0,Not Graduate,Yes,6644.0,1921.0,120,1.0,Semiurban,177.0,Y
+SYN00036,Male,No,0,Graduate,No,8678.0,0.0,360,1.0,Urban,354.0,Y
+SYN00037,Male,No,3+,Graduate,No,4558.0,2267.0,360,1.0,Urban,233.0,Y
+SYN00038,Male,Yes,0,Graduate,No,8991.0,2912.0,300,1.0,Rural,191.0,Y
+SYN00039,Male,Yes,1,Not Graduate,No,1746.0,0.0,360,1.0,Rural,47.0,Y
+SYN00040,Male,Yes,2,Not Graduate,No,4547.0,1182.0,360,1.0,Urban,202.0,Y
+SYN00041,Female,No,0,Graduate,No,4582.0,0.0,360,1.0,Semiurban,196.0,N
+SYN00042,Female,Yes,0,Graduate,No,3250.0,0.0,360,1.0,Urban,105.0,Y
+SYN00043,Male,Yes,0,Graduate,No,15397.0,2265.0,360,1.0,Semiurban,192.0,Y
+SYN00044,Female,Yes,0,Graduate,Yes,4523.0,2573.0,360,0.0,Urban,195.0,N
+SYN00045,Female,No,0,Graduate,No,3813.0,0.0,360,0.0,Rural,59.0,N
+SYN00046,Male,Yes,0,Graduate,No,4736.0,0.0,360,1.0,Rural,55.0,Y
+SYN00047,Male,No,2,Graduate,No,1717.0,0.0,360,1.0,Urban,53.0,Y
+SYN00048,Male,Yes,3+,Graduate,No,3197.0,2174.0,120,1.0,Semiurban,200.0,N
+SYN00049,Male,No,2,Graduate,No,7644.0,3063.0,360,1.0,Urban,121.0,Y
+SYN00050,Male,Yes,0,Graduate,No,3414.0,1220.0,360,1.0,Semiurban,173.0,Y
+SYN00051,Male,Yes,0,Graduate,No,3089.0,0.0,360,1.0,Urban,107.0,Y
+SYN00052,Female,No,0,Graduate,No,8998.0,2185.0,360,0.0,Urban,406.0,N
+SYN00053,Male,No,0,Not Graduate,No,9137.0,8339.0,240,1.0,Rural,324.0,Y
+SYN00054,Female,Yes,3+,Graduate,Yes,6054.0,2323.0,360,1.0,Urban,199.0,Y
+SYN00055,Female,Yes,0,Graduate,No,3724.0,0.0,120,0.0,Rural,53.0,N
+SYN00056,Male,No,0,Graduate,Yes,4148.0,0.0,360,1.0,Urban,76.0,Y
+SYN00057,Male,No,2,Graduate,No,3127.0,2402.0,360,1.0,Semiurban,114.0,Y
+SYN00058,Male,Yes,0,Graduate,No,2843.0,1219.0,360,0.0,Semiurban,86.0,N
+SYN00059,Male,Yes,0,Graduate,Yes,2773.0,0.0,360,1.0,Rural,45.0,Y
+SYN00060,Male,No,0,Not Graduate,Yes,3432.0,945.0,360,1.0,Urban,73.0,Y
+SYN00061,Male,No,1,Graduate,No,2787.0,0.0,360,1.0,Urban,116.0,Y
+SYN00062,Male,No,2,Graduate,Yes,2139.0,0.0,360,0.0,Rural,80.0,Y
+SYN00063,Female,Yes,0,Graduate,No,5217.0,531.0,360,1.0,Rural,127.0,Y
+SYN00064,Male,Yes,3+,Graduate,No,5257.0,1685.0,360,1.0,Semiurban,300.0,Y
+SYN00065,Male,No,2,Graduate,No,10942.0,2771.0,120,1.0,Urban,252.0,Y
+SYN00066,Male,No,2,Not Graduate,No,3347.0,1775.0,360,1.0,Urban,124.0,Y
+SYN00067,Male,No,0,Graduate,No,5421.0,2857.0,120,1.0,Rural,318.0,Y
+SYN00068,,Yes,0,Graduate,,5466.0,0.0,360,1.0,Semiurban,139.0,Y
+SYN00069,Male,Yes,2,Graduate,Yes,4118.0,1040.0,360,,Semiurban,,Y
+SYN00070,Male,No,0,Graduate,No,6783.0,1928.0,360,1.0,Urban,199.0,Y
+SYN00071,Male,Yes,1,Not Graduate,No,6889.0,2030.0,180,1.0,Urban,245.0,Y
+SYN00072,Female,No,2,Graduate,No,5507.0,1679.0,240,1.0,Rural,228.0,Y
+SYN00073,Male,Yes,0,Graduate,No,4114.0,3691.0,360,1.0,Rural,189.0,Y
+SYN00074,Male,No,2,Graduate,No,3910.0,0.0,180,1.0,Urban,98.0,N
+SYN00075,Male,No,3+,Graduate,No,2359.0,0.0,360,1.0,Rural,45.0,Y
+SYN00076,Male,Yes,1,Graduate,No,3125.0,2067.0,360,0.0,Semiurban,149.0,N
+SYN00077,Male,Yes,0,Graduate,,3425.0,917.0,360,0.0,Semiurban,77.0,N
+SYN00078,Male,Yes,2,Graduate,No,2665.0,0.0,300,1.0,Semiurban,108.0,Y
+SYN00079,Female,Yes,0,Not Graduate,Yes,5825.0,0.0,360,1.0,Rural,211.0,N
+SYN00080,Male,Yes,2,Graduate,No,8504.0,5381.0,360,1.0,Semiurban,338.0,Y
+SYN00081,Male,Yes,2,Graduate,Yes,2969.0,0.0,360,1.0,Semiurban,107.0,Y
+SYN00082,,No,2,Graduate,No,5387.0,0.0,120,1.0,Rural,55.0,Y
+SYN00083,Male,Yes,0,Graduate,Yes,2788.0,422.0,300,0.0,Urban,71.0,N
+SYN00084,Male,Yes,0,Not Graduate,No,4014.0,2883.0,360,1.0,Rural,175.0,Y
+SYN00085,Male,Yes,0,Graduate,No,3310.0,1904.0,360,1.0,Semiurban,138.0,Y
+SYN00086,Female,Yes,0,Not Graduate,No,6317.0,3536.0,360,0.0,Semiurban,357.0,N
+SYN00087,Male,Yes,0,Not Graduate,No,3330.0,0.0,120,1.0,Semiurban,146.0,N
+SYN00088,Male,Yes,1,Graduate,Yes,7753.0,2381.0,360,1.0,Semiurban,236.0,Y
+SYN00089,Male,No,0,Graduate,No,4135.0,0.0,180,1.0,Semiurban,92.0,Y
+SYN00090,Male,Yes,2,Not Graduate,No,3379.0,0.0,360,1.0,Semiurban,106.0,Y
+SYN00091,Male,No,3+,Graduate,No,2498.0,1615.0,360,0.0,Rural,82.0,N
+SYN00092,Male,Yes,0,Graduate,No,5306.0,2024.0,360,1.0,Rural,110.0,Y
+SYN00093,Male,Yes,2,Not Graduate,No,7314.0,2621.0,180,1.0,Rural,434.0,N
+SYN00094,Male,No,1,Not Graduate,No,5360.0,0.0,360,1.0,Urban,205.0,Y
+SYN00095,Male,No,0,Graduate,No,14320.0,3252.0,240,0.0,Semiurban,765.0,N
+SYN00096,Male,Yes,0,Graduate,No,9556.0,1586.0,180,1.0,Semiurban,196.0,N
+SYN00097,Male,Yes,2,Graduate,No,4009.0,1028.0,360,1.0,Urban,54.0,Y
+SYN00098,Male,Yes,3+,Not Graduate,No,3988.0,5369.0,360,1.0,Rural,237.0,Y
+SYN00099,Female,Yes,1,Graduate,Yes,5913.0,0.0,360,0.0,Urban,252.0,N
+SYN00100,Female,Yes,3+,Graduate,No,3075.0,1504.0,360,1.0,Urban,68.0,Y
+SYN00101,Male,Yes,3+,Graduate,No,8376.0,1934.0,300,1.0,Urban,145.0,Y
+SYN00102,Male,Yes,0,Not Graduate,No,5602.0,2066.0,360,0.0,Urban,95.0,N
+SYN00103,Female,Yes,1,Not Graduate,No,5315.0,1647.0,360,1.0,Semiurban,256.0,Y
+SYN00104,Female,No,0,Graduate,No,6591.0,1981.0,360,1.0,Semiurban,322.0,Y
+SYN00105,Female,No,3+,Graduate,Yes,11064.0,0.0,360,1.0,Semiurban,380.0,Y
+SYN00106,Male,Yes,0,Not Graduate,Yes,5092.0,0.0,120,1.0,Urban,60.0,Y
+SYN00107,Male,Yes,0,Not Graduate,Yes,4418.0,615.0,360,1.0,Urban,178.0,Y
+SYN00108,Male,Yes,2,Graduate,No,9940.0,5118.0,360,1.0,Rural,387.0,Y
+SYN00109,Female,Yes,0,Graduate,Yes,7584.0,1856.0,360,1.0,Urban,147.0,Y
+SYN00110,Male,No,2,Graduate,No,3982.0,0.0,360,1.0,Semiurban,81.0,Y
+SYN00111,Male,No,0,Graduate,No,4687.0,0.0,300,1.0,Semiurban,129.0,Y
+SYN00112,Male,No,3+,Graduate,No,5155.0,1579.0,360,0.0,Semiurban,145.0,N
+SYN00113,Male,No,2,Graduate,No,5602.0,1428.0,180,1.0,Rural,309.0,N
+SYN00114,Male,No,0,Graduate,No,2373.0,0.0,240,1.0,Semiurban,63.0,Y
+SYN00115,Female,No,2,Not Graduate,Yes,2162.0,1491.0,360,1.0,Rural,84.0,Y
+SYN00116,Female,Yes,0,Graduate,No,3000.0,0.0,360,1.0,Rural,101.0,Y
+SYN00117,Female,Yes,1,Graduate,Yes,2886.0,1443.0,180,1.0,Urban,142.0,Y
+SYN00118,Male,Yes,1,Graduate,Yes,3388.0,0.0,360,1.0,Urban,34.0,Y
+SYN00119,Male,Yes,2,Graduate,No,6421.0,0.0,300,1.0,Semiurban,203.0,Y
+SYN00120,Male,Yes,0,Graduate,Yes,4296.0,0.0,360,1.0,Semiurban,,Y
+SYN00121,Male,No,0,Graduate,No,5157.0,777.0,360,1.0,Semiurban,137.0,Y
+SYN00122,Male,Yes,1,Graduate,No,2535.0,1035.0,180,0.0,Urban,124.0,N
+SYN00123,Male,Yes,1,Graduate,No,3711.0,755.0,360,0.0,Urban,132.0,N
+SYN00124,Male,Yes,0,Not Graduate,No,6271.0,1160.0,360,1.0,Semiurban,170.0,Y
+SYN00125,Male,Yes,0,Graduate,No,6295.0,1332.0,360,1.0,Semiurban,121.0,Y
+SYN00126,Male,Yes,0,Not Graduate,No,3254.0,0.0,360,1.0,Semiurban,90.0,Y
+SYN00127,Male,No,2,Not Graduate,No,5069.0,1384.0,360,1.0,Rural,137.0,Y
+SYN00128,Male,Yes,0,Not Graduate,No,14037.0,0.0,360,0.0,Urban,589.0,N
+SYN00129,Male,No,0,Graduate,No,4634.0,1201.0,360,0.0,Semiurban,167.0,N
+SYN00130,Male,Yes,3+,Graduate,No,3306.0,3642.0,360,1.0,Rural,280.0,Y
+SYN00131,Female,Yes,0,Graduate,No,4286.0,2445.0,360,0.0,Semiurban,159.0,N
+SYN00132,Male,Yes,2,Graduate,Yes,4896.0,0.0,360,1.0,Semiurban,191.0,Y
+SYN00133,Male,No,0,Graduate,No,4335.0,1210.0,360,0.0,Semiurban,66.0,N
+SYN00134,Male,No,2,Not Graduate,No,4602.0,0.0,360,1.0,Urban,94.0,Y
+SYN00135,Male,Yes,2,Graduate,No,2272.0,0.0,360,1.0,Rural,29.0,Y
+SYN00136,Female,No,2,Not Graduate,No,2889.0,1955.0,360,1.0,Semiurban,54.0,Y
+SYN00137,Male,Yes,0,Graduate,No,4339.0,3084.0,360,0.0,Semiurban,313.0,N
+SYN00138,Female,No,0,Graduate,No,4304.0,3138.0,360,1.0,Semiurban,261.0,Y
+SYN00139,Male,Yes,2,Graduate,No,3522.0,0.0,360,1.0,Semiurban,112.0,Y
+SYN00140,Male,Yes,0,Graduate,No,4279.0,1382.0,360,1.0,Urban,162.0,Y
+SYN00141,Male,No,0,Graduate,No,4820.0,2023.0,360,1.0,Rural,205.0,Y
+SYN00142,Female,Yes,0,Graduate,No,7293.0,1702.0,360,0.0,Semiurban,291.0,N
+SYN00143,Male,Yes,3+,Graduate,Yes,4449.0,1807.0,240,1.0,Urban,244.0,Y
+SYN00144,Male,Yes,1,Graduate,No,5708.0,0.0,360,1.0,Semiurban,176.0,Y
+SYN00145,Male,Yes,1,Graduate,No,3566.0,828.0,360,1.0,Rural,159.0,Y
+SYN00146,Male,No,2,Not Graduate,No,6223.0,1777.0,120,1.0,Semiurban,,Y
+SYN00147,Male,No,0,Graduate,No,5641.0,3662.0,360,1.0,Semiurban,411.0,Y
+SYN00148,Male,No,0,Graduate,No,7208.0,960.0,360,1.0,Semiurban,91.0,Y
+SYN00149,Male,Yes,0,Graduate,No,6679.0,1448.0,360,1.0,Rural,191.0,Y
+SYN00150,Female,Yes,1,Graduate,Yes,6275.0,1534.0,360,1.0,Semiurban,319.0,Y
+SYN00151,Female,Yes,0,Graduate,Yes,4451.0,1787.0,360,1.0,Rural,102.0,Y
+SYN00152,Male,Yes,2,Graduate,Yes,5284.0,0.0,360,1.0,Urban,79.0,Y
+SYN00153,Male,Yes,2,Not Graduate,No,7957.0,0.0,360,1.0,Rural,181.0,Y
+SYN00154,Male,No,0,Graduate,No,3374.0,2788.0,360,0.0,Rural,154.0,N
+SYN00155,Male,No,1,Graduate,No,3415.0,2577.0,360,0.0,Semiurban,256.0,N
+SYN00156,Male,No,0,Graduate,No,5119.0,1293.0,300,1.0,Semiurban,252.0,N
+SYN00157,Male,Yes,3+,Graduate,No,5754.0,2087.0,360,1.0,Urban,206.0,Y
+SYN00158,Female,Yes,3+,Graduate,No,3096.0,1274.0,180,0.0,Semiurban,193.0,N
+SYN00159,Female,Yes,3+,Graduate,No,4504.0,0.0,360,1.0,Urban,146.0,Y
+SYN00160,Male,Yes,0,Graduate,No,4460.0,5865.0,120,1.0,Urban,419.0,N
+SYN00161,Female,Yes,0,Graduate,No,1544.0,2096.0,180,1.0,Rural,68.0,Y
+SYN00162,Male,Yes,0,Graduate,No,4189.0,1103.0,360,1.0,Urban,143.0,Y
+SYN00163,Male,Yes,0,Graduate,No,4321.0,2187.0,240,1.0,Semiurban,72.0,Y
+SYN00164,Male,No,0,Graduate,No,4315.0,1016.0,360,1.0,Urban,55.0,Y
+SYN00165,Male,Yes,0,Graduate,No,9490.0,1097.0,180,1.0,Semiurban,367.0,Y
+SYN00166,Female,No,3+,Graduate,No,2546.0,1187.0,360,0.0,Semiurban,53.0,Y
+SYN00167,Female,Yes,0,Graduate,No,3095.0,1600.0,300,1.0,Semiurban,137.0,Y
+SYN00168,Male,Yes,0,Graduate,Yes,1266.0,0.0,180,1.0,Semiurban,44.0,Y
+SYN00169,Female,Yes,2,Not Graduate,No,3676.0,2668.0,120,1.0,Rural,71.0,Y
+SYN00170,Male,Yes,1,Graduate,No,3836.0,2595.0,360,1.0,Semiurban,165.0,Y
+SYN00171,Male,Yes,2,Graduate,Yes,3623.0,0.0,360,1.0,Rural,123.0,Y
+SYN00172,Male,Yes,1,Not Graduate,No,8134.0,1524.0,360,1.0,Semiurban,397.0,Y
+SYN00173,Female,No,2,Not Graduate,No,7189.0,2289.0,180,1.0,Semiurban,194.0,Y
+SYN00174,Male,Yes,1,Graduate,No,4861.0,1459.0,360,1.0,Urban,279.0,Y
+SYN00175,Male,Yes,0,Graduate,No,3884.0,1739.0,180,0.0,Urban,222.0,N
+SYN00176,Male,Yes,1,Graduate,Yes,7809.0,0.0,360,1.0,Rural,256.0,Y
+SYN00177,Female,Yes,0,Not Graduate,No,4629.0,0.0,360,0.0,Semiurban,110.0,N
+SYN00178,Female,Yes,0,Graduate,No,3105.0,0.0,300,1.0,Semiurban,108.0,Y
+SYN00179,Female,Yes,0,Not Graduate,No,1982.0,4431.0,360,1.0,Rural,247.0,Y
+SYN00180,Female,No,0,Graduate,No,3749.0,1834.0,360,1.0,Urban,115.0,Y
+SYN00181,Female,No,2,Not Graduate,No,6818.0,3604.0,360,1.0,Rural,466.0,Y
+SYN00182,Male,No,0,Graduate,No,14593.0,2643.0,120,1.0,Urban,720.0,Y
+SYN00183,Male,Yes,0,Graduate,No,4821.0,0.0,360,1.0,Rural,130.0,Y
+SYN00184,Female,Yes,0,Graduate,No,3189.0,0.0,120,1.0,Urban,113.0,Y
+SYN00185,Male,No,2,Graduate,No,2585.0,0.0,360,1.0,Urban,73.0,Y
+SYN00186,Male,Yes,0,Graduate,No,6161.0,1303.0,360,0.0,Semiurban,,Y
+SYN00187,Male,Yes,1,Graduate,No,1935.0,0.0,360,1.0,Urban,75.0,Y
+SYN00188,Female,Yes,2,Graduate,No,6156.0,2717.0,300,1.0,Rural,96.0,Y
+SYN00189,Male,No,0,Graduate,No,7036.0,3743.0,360,0.0,Semiurban,138.0,N
+SYN00190,Female,Yes,2,Not Graduate,Yes,5815.0,2331.0,360,,Urban,177.0,N
+SYN00191,Male,No,0,Not Graduate,No,4189.0,0.0,180,1.0,Urban,176.0,Y
+SYN00192,Male,No,0,Graduate,No,6201.0,0.0,360,1.0,Rural,148.0,Y
+SYN00193,Female,Yes,1,Graduate,Yes,5092.0,2070.0,360,1.0,Semiurban,294.0,Y
+SYN00194,Male,No,3+,Graduate,No,3168.0,2024.0,360,,Rural,136.0,Y
+SYN00195,Male,Yes,0,Not Graduate,No,11792.0,0.0,360,1.0,Urban,237.0,N
+SYN00196,Male,Yes,1,Graduate,Yes,3921.0,5728.0,180,1.0,Rural,401.0,Y
+SYN00197,Female,Yes,0,Graduate,Yes,6890.0,3716.0,360,1.0,Semiurban,314.0,Y
+SYN00198,Male,No,1,Not Graduate,No,1395.0,2959.0,360,1.0,Semiurban,98.0,Y
+SYN00199,Male,Yes,1,Not Graduate,No,8851.0,0.0,360,0.0,Semiurban,102.0,Y
+SYN00200,Female,Yes,1,Graduate,Yes,9744.0,0.0,120,0.0,Urban,135.0,N
+SYN00201,Female,Yes,1,Graduate,No,4745.0,0.0,360,1.0,Rural,71.0,Y
+SYN00202,Male,Yes,0,Graduate,No,6182.0,0.0,300,1.0,Rural,141.0,Y
+SYN00203,Male,Yes,1,Not Graduate,No,6181.0,2566.0,360,1.0,Semiurban,273.0,Y
+SYN00204,Male,Yes,1,Graduate,No,3390.0,2389.0,360,1.0,Rural,120.0,Y
+SYN00205,Male,Yes,1,Graduate,,6146.0,1160.0,180,1.0,Urban,90.0,Y
+SYN00206,Male,No,0,Graduate,No,3120.0,3635.0,180,1.0,Urban,130.0,Y
+SYN00207,Male,Yes,0,Graduate,No,3448.0,0.0,120,1.0,Urban,84.0,Y
+SYN00208,Male,No,0,Graduate,No,8213.0,0.0,360,1.0,Semiurban,367.0,Y
+SYN00209,Male,Yes,0,Graduate,Yes,7611.0,1948.0,360,1.0,Urban,227.0,Y
+SYN00210,Male,No,0,Not Graduate,No,3284.0,2300.0,360,1.0,Semiurban,73.0,Y
+SYN00211,Male,Yes,0,Not Graduate,Yes,3240.0,3250.0,360,1.0,Urban,197.0,Y
+SYN00212,Male,Yes,2,Graduate,No,3385.0,0.0,360,1.0,Rural,143.0,Y
+SYN00213,Female,No,0,Not Graduate,Yes,6743.0,0.0,360,1.0,Rural,,Y
+SYN00214,Female,Yes,2,Graduate,No,2836.0,0.0,360,0.0,Semiurban,111.0,N
+SYN00215,Female,Yes,0,Graduate,,5588.0,1035.0,360,1.0,Urban,281.0,Y
+SYN00216,Male,No,2,Graduate,No,6791.0,985.0,360,,Rural,251.0,Y
+SYN00217,Male,No,0,Not Graduate,No,4473.0,3503.0,360,1.0,Urban,,Y
+SYN00218,Female,Yes,0,Not Graduate,Yes,7747.0,3634.0,360,1.0,Rural,127.0,Y
+SYN00219,Male,Yes,1,Not Graduate,,4015.0,0.0,360,1.0,Semiurban,157.0,Y
+SYN00220,Male,No,3+,Not Graduate,No,4201.0,4221.0,360,1.0,Semiurban,337.0,Y
+SYN00221,Male,No,0,Not Graduate,No,2868.0,0.0,360,1.0,Urban,121.0,Y
+SYN00222,Male,No,0,Graduate,No,7774.0,2812.0,180,1.0,Rural,283.0,Y
+SYN00223,Female,Yes,1,Not Graduate,No,3187.0,1267.0,360,0.0,Rural,167.0,Y
+SYN00224,Male,No,2,Graduate,No,5569.0,4749.0,360,0.0,Semiurban,174.0,N
+SYN00225,Female,Yes,0,Graduate,No,4511.0,0.0,360,,Rural,140.0,Y
+SYN00226,Male,No,0,Graduate,Yes,2762.0,1648.0,360,1.0,Rural,99.0,N
+SYN00227,Male,Yes,0,Graduate,No,3448.0,1431.0,360,1.0,Urban,151.0,Y
+SYN00228,Male,No,3+,Graduate,No,9334.0,0.0,240,1.0,Rural,314.0,Y
+SYN00229,Male,Yes,0,Graduate,No,5171.0,0.0,360,1.0,Semiurban,115.0,Y
+SYN00230,Male,Yes,0,Graduate,No,2823.0,2835.0,360,1.0,Semiurban,99.0,Y
+SYN00231,Male,No,3+,Graduate,No,5446.0,0.0,360,1.0,Urban,116.0,Y
+SYN00232,Female,Yes,0,Not Graduate,No,4346.0,0.0,360,1.0,Rural,144.0,Y
+SYN00233,Male,No,0,Graduate,No,26292.0,0.0,360,1.0,Rural,886.0,Y
+SYN00234,Female,Yes,0,Graduate,Yes,5391.0,0.0,360,,Urban,194.0,Y
+SYN00235,Female,Yes,0,Graduate,,3865.0,1369.0,180,1.0,Semiurban,76.0,Y
+SYN00236,Male,Yes,0,Graduate,No,9509.0,1843.0,360,1.0,Semiurban,439.0,Y
+SYN00237,Female,Yes,0,Graduate,No,1862.0,0.0,360,1.0,Rural,63.0,Y
+SYN00238,Male,Yes,2,Not Graduate,Yes,4901.0,3994.0,120,1.0,Rural,98.0,Y
+SYN00239,Male,Yes,2,Graduate,No,12673.0,0.0,360,0.0,Urban,276.0,N
+SYN00240,Female,Yes,0,Graduate,No,4411.0,0.0,360,1.0,Semiurban,116.0,Y
+SYN00241,Female,No,1,Not Graduate,No,1965.0,0.0,360,0.0,Semiurban,44.0,N
+SYN00242,Male,No,0,Graduate,Yes,3835.0,3516.0,360,1.0,Semiurban,104.0,Y
+SYN00243,Male,No,3+,Not Graduate,No,9675.0,1320.0,360,1.0,Semiurban,190.0,Y
+SYN00244,Male,Yes,0,Graduate,No,5642.0,1922.0,300,1.0,Urban,82.0,Y
+SYN00245,Female,Yes,1,Not Graduate,No,3073.0,0.0,360,1.0,Urban,41.0,Y
+SYN00246,Male,Yes,0,Graduate,No,3319.0,0.0,360,1.0,Semiurban,64.0,Y
+SYN00247,Male,No,1,Not Graduate,No,3534.0,0.0,360,1.0,Rural,137.0,Y
+SYN00248,Male,No,0,Graduate,No,5600.0,2080.0,360,1.0,Semiurban,218.0,Y
+SYN00249,Male,Yes,2,Not Graduate,No,9128.0,0.0,360,1.0,Urban,227.0,Y
+SYN00250,Male,No,0,Not Graduate,No,7913.0,2709.0,360,0.0,Rural,352.0,N
+SYN00251,Female,Yes,3+,Graduate,,5872.0,1272.0,180,0.0,Rural,207.0,N
+SYN00252,Male,Yes,0,Not Graduate,,2402.0,1434.0,360,1.0,Semiurban,56.0,N
+SYN00253,Male,Yes,2,Graduate,Yes,2407.0,2733.0,360,1.0,Urban,91.0,Y
+SYN00254,Male,Yes,2,Graduate,No,6104.0,0.0,360,0.0,Semiurban,109.0,N
+SYN00255,Female,No,3+,Not Graduate,No,2386.0,1565.0,360,1.0,Semiurban,122.0,Y
+SYN00256,Female,No,0,Graduate,,4176.0,0.0,360,1.0,Semiurban,109.0,Y
+SYN00257,Male,Yes,0,Graduate,No,5443.0,2128.0,180,1.0,Urban,178.0,Y
+SYN00258,Male,Yes,0,Graduate,Yes,2647.0,1628.0,360,1.0,Urban,126.0,Y
+SYN00259,Male,No,0,Graduate,No,2801.0,0.0,360,1.0,Semiurban,123.0,Y
+SYN00260,Male,No,1,Not Graduate,No,4460.0,1692.0,300,1.0,Semiurban,129.0,Y
+SYN00261,Female,Yes,3+,Graduate,No,6014.0,0.0,360,1.0,Semiurban,170.0,Y
+SYN00262,Male,Yes,3+,Graduate,Yes,7949.0,0.0,360,1.0,Urban,213.0,Y
+SYN00263,Male,Yes,0,Graduate,No,6333.0,986.0,180,1.0,Semiurban,257.0,Y
+SYN00264,Female,Yes,1,Graduate,No,4850.0,3277.0,360,1.0,Rural,289.0,Y
+SYN00265,Male,No,2,Not Graduate,No,3219.0,508.0,360,1.0,Urban,132.0,Y
+SYN00266,Male,Yes,3+,Not Graduate,No,2737.0,1598.0,240,0.0,Semiurban,74.0,N
+SYN00267,Male,No,0,Graduate,,3621.0,1465.0,360,0.0,Semiurban,131.0,Y
+SYN00268,Male,Yes,0,Graduate,No,5739.0,0.0,360,1.0,Semiurban,220.0,Y
+SYN00269,Male,Yes,2,Graduate,No,5532.0,0.0,240,1.0,Rural,129.0,Y
+SYN00270,Male,No,0,Graduate,No,1636.0,3510.0,240,1.0,Rural,229.0,Y
+SYN00271,Male,Yes,0,Graduate,No,3156.0,0.0,360,1.0,Urban,72.0,Y
+SYN00272,Male,Yes,3+,Graduate,No,8538.0,2679.0,360,1.0,Urban,308.0,Y
+SYN00273,Male,No,3+,Graduate,No,4864.0,0.0,360,1.0,Urban,129.0,Y
+SYN00274,Male,No,3+,Graduate,No,2302.0,0.0,360,1.0,Urban,58.0,Y
+SYN00275,Male,Yes,2,Graduate,No,15183.0,5168.0,360,1.0,Semiurban,806.0,Y
+SYN00276,Male,Yes,0,Graduate,No,4608.0,973.0,360,0.0,Rural,86.0,N
+SYN00277,Male,Yes,0,Not Graduate,No,5666.0,2465.0,360,1.0,Rural,243.0,Y
+SYN00278,,Yes,0,Graduate,No,5709.0,2428.0,360,1.0,Urban,258.0,Y
+SYN00279,Female,Yes,1,Graduate,No,3890.0,0.0,360,1.0,Semiurban,155.0,Y
+SYN00280,Male,Yes,0,Not Graduate,No,3249.0,1560.0,360,1.0,Urban,151.0,Y
+SYN00281,Male,No,1,Not Graduate,No,13505.0,0.0,360,1.0,Semiurban,589.0,Y
+SYN00282,Male,No,0,Graduate,No,7720.0,916.0,360,1.0,Urban,350.0,Y
+SYN00283,Male,No,2,Graduate,,7051.0,0.0,180,1.0,Rural,157.0,Y
+SYN00284,Male,No,0,Graduate,No,6236.0,1507.0,360,1.0,Rural,310.0,Y
+SYN00285,Male,No,0,Graduate,No,2831.0,0.0,360,1.0,Urban,123.0,Y
+SYN00286,Male,No,0,Graduate,No,8855.0,2476.0,120,1.0,Semiurban,215.0,Y
+SYN00287,Male,No,0,Graduate,No,3067.0,3425.0,360,1.0,Semiurban,204.0,Y
+SYN00288,Male,Yes,2,Graduate,No,5386.0,1683.0,360,1.0,Rural,140.0,Y
+SYN00289,Male,Yes,0,Graduate,No,2060.0,0.0,360,1.0,Semiurban,67.0,Y
+SYN00290,Female,Yes,0,Not Graduate,No,1685.0,2049.0,360,1.0,Urban,50.0,Y
+SYN00291,Male,Yes,2,Graduate,Yes,5482.0,0.0,360,1.0,Semiurban,196.0,Y
+SYN00292,Female,Yes,1,Not Graduate,No,3120.0,0.0,360,1.0,Urban,77.0,Y
+SYN00293,Male,Yes,0,Not Graduate,No,1729.0,0.0,360,1.0,Semiurban,53.0,Y
+SYN00294,Female,Yes,0,Not Graduate,Yes,6126.0,0.0,180,1.0,Urban,67.0,Y
+SYN00295,Female,Yes,0,Graduate,No,13495.0,2476.0,360,0.0,Semiurban,548.0,N
+SYN00296,Female,Yes,1,Not Graduate,No,9365.0,0.0,120,1.0,Rural,256.0,Y
+SYN00297,Female,No,0,Graduate,No,4111.0,0.0,360,0.0,Urban,131.0,N
+SYN00298,Female,No,0,Graduate,No,4696.0,875.0,360,1.0,Semiurban,117.0,Y
+SYN00299,Male,Yes,0,Not Graduate,No,7287.0,2471.0,360,1.0,Rural,147.0,Y
+SYN00300,Female,Yes,1,Graduate,No,8193.0,1329.0,360,0.0,Urban,240.0,Y
+SYN00301,Male,Yes,0,Graduate,No,3937.0,2324.0,360,,Semiurban,269.0,Y
+SYN00302,,No,2,Graduate,Yes,4756.0,0.0,180,1.0,Semiurban,85.0,Y
+SYN00303,Male,No,0,Not Graduate,No,5433.0,1058.0,120,0.0,Semiurban,218.0,N
+SYN00304,Female,Yes,1,Graduate,No,6167.0,0.0,180,1.0,Rural,72.0,Y
+SYN00305,Male,No,0,Graduate,No,4374.0,0.0,180,,Semiurban,154.0,N
+SYN00306,Male,Yes,0,Not Graduate,No,4403.0,0.0,360,1.0,Semiurban,81.0,Y
+SYN00307,Male,Yes,0,Graduate,No,9320.0,1620.0,360,1.0,Urban,282.0,Y
+SYN00308,Male,No,2,Graduate,No,8559.0,0.0,360,1.0,Urban,196.0,Y
+SYN00309,Male,Yes,2,Graduate,No,5935.0,1548.0,360,1.0,Urban,104.0,Y
+SYN00310,Male,Yes,0,Not Graduate,No,11043.0,0.0,120,0.0,Rural,244.0,N
+SYN00311,Male,Yes,0,Graduate,No,3854.0,3108.0,360,1.0,Rural,155.0,Y
+SYN00312,Male,Yes,3+,Graduate,No,10525.0,1355.0,360,1.0,Rural,336.0,Y
+SYN00313,Male,No,0,Graduate,No,6132.0,0.0,360,1.0,Urban,270.0,Y
+SYN00314,Male,No,0,Not Graduate,No,23993.0,1635.0,360,1.0,Semiurban,678.0,Y
+SYN00315,Male,Yes,0,Graduate,No,2575.0,1186.0,180,0.0,Rural,158.0,N
+SYN00316,Male,Yes,1,Graduate,No,3312.0,1615.0,360,1.0,Semiurban,129.0,Y
+SYN00317,Male,No,1,Not Graduate,No,5764.0,0.0,360,1.0,Urban,79.0,Y
+SYN00318,Male,Yes,1,Graduate,No,5702.0,1881.0,360,0.0,Rural,137.0,N
+SYN00319,Female,No,3+,Graduate,No,12395.0,0.0,300,0.0,Urban,301.0,N
+SYN00320,Female,No,0,Graduate,No,3347.0,0.0,120,,Urban,72.0,N
+SYN00321,Male,Yes,0,Not Graduate,No,7350.0,0.0,360,1.0,Rural,296.0,Y
+SYN00322,Male,No,0,Graduate,Yes,8360.0,3572.0,360,1.0,Semiurban,403.0,Y
+SYN00323,Male,Yes,0,Graduate,No,6650.0,0.0,360,1.0,Semiurban,201.0,Y
+SYN00324,Female,Yes,0,Graduate,No,2891.0,3737.0,360,1.0,Semiurban,180.0,N
+SYN00325,Male,Yes,0,Graduate,No,9451.0,0.0,360,0.0,Rural,226.0,N
+SYN00326,Female,Yes,0,Not Graduate,Yes,8644.0,3317.0,360,1.0,Urban,376.0,Y
+SYN00327,Male,No,1,Graduate,No,6309.0,0.0,360,1.0,Rural,91.0,Y
+SYN00328,Male,No,0,Graduate,No,5178.0,2854.0,360,0.0,Semiurban,126.0,N
+SYN00329,Male,No,0,Not Graduate,No,5235.0,1359.0,360,0.0,Urban,136.0,N
+SYN00330,Female,No,1,Graduate,Yes,4495.0,0.0,360,1.0,Semiurban,72.0,Y
+SYN00331,Male,Yes,1,Graduate,Yes,6441.0,0.0,360,0.0,Semiurban,217.0,N
+SYN00332,Male,Yes,2,Graduate,No,4748.0,2004.0,360,1.0,Urban,73.0,Y
+SYN00333,Female,No,2,Graduate,No,3059.0,1323.0,360,1.0,Semiurban,,Y
+SYN00334,Male,No,1,Graduate,No,2768.0,2412.0,360,1.0,Semiurban,215.0,Y
+SYN00335,Male,Yes,0,Graduate,No,3210.0,0.0,360,0.0,Semiurban,144.0,N
+SYN00336,Male,Yes,0,Graduate,No,5224.0,690.0,360,0.0,Rural,160.0,N
+SYN00337,Female,Yes,1,Graduate,No,4612.0,0.0,360,1.0,Rural,126.0,Y
+SYN00338,Male,Yes,0,Graduate,No,5207.0,0.0,360,1.0,Semiurban,193.0,Y
+SYN00339,Female,No,0,Graduate,No,6005.0,1182.0,360,1.0,Semiurban,81.0,Y
+SYN00340,Male,Yes,0,Graduate,No,3416.0,1995.0,360,1.0,Semiurban,135.0,Y
+SYN00341,Female,No,0,Not Graduate,No,9729.0,3327.0,360,0.0,Semiurban,176.0,N
+SYN00342,Female,No,0,Graduate,No,4089.0,2464.0,360,1.0,Urban,157.0,Y
+SYN00343,Male,No,0,Not Graduate,No,3764.0,0.0,180,1.0,Urban,167.0,Y
+SYN00344,Female,Yes,2,Graduate,No,5950.0,3455.0,360,1.0,Urban,342.0,Y
+SYN00345,Female,Yes,3+,Not Graduate,No,1866.0,0.0,360,1.0,Semiurban,83.0,Y
+SYN00346,Female,No,0,Graduate,No,3149.0,0.0,360,1.0,Rural,114.0,Y
+SYN00347,Male,No,3+,Graduate,No,7635.0,0.0,360,0.0,Semiurban,239.0,Y
+SYN00348,Male,Yes,0,Graduate,Yes,1961.0,1743.0,360,1.0,Semiurban,135.0,Y
+SYN00349,Male,No,3+,Graduate,No,8175.0,1644.0,360,1.0,Semiurban,325.0,Y
+SYN00350,Male,Yes,3+,Graduate,No,9952.0,0.0,360,1.0,Semiurban,261.0,Y
+SYN00351,Male,No,0,Graduate,No,3887.0,2033.0,360,0.0,Semiurban,120.0,N
+SYN00352,Male,Yes,2,Not Graduate,No,5409.0,1183.0,360,0.0,Semiurban,186.0,N
+SYN00353,Male,Yes,3+,Graduate,No,8181.0,2984.0,360,1.0,Semiurban,213.0,Y
+SYN00354,Male,Yes,3+,Not Graduate,No,3702.0,1226.0,360,1.0,Urban,133.0,Y
+SYN00355,Male,Yes,3+,Not Graduate,No,7215.0,0.0,360,0.0,Semiurban,109.0,N
+SYN00356,Female,Yes,1,Not Graduate,No,3342.0,1724.0,360,1.0,Semiurban,151.0,Y
+SYN00357,Female,Yes,0,Graduate,No,3682.0,2390.0,240,1.0,Rural,113.0,Y
+SYN00358,Male,Yes,2,Graduate,No,3135.0,693.0,360,,Rural,78.0,Y
+SYN00359,Male,No,1,Graduate,No,5549.0,3120.0,240,1.0,Rural,238.0,Y
+SYN00360,Female,Yes,1,Graduate,No,8341.0,1424.0,360,0.0,Semiurban,153.0,Y
+SYN00361,Male,No,0,Not Graduate,No,4264.0,0.0,360,,Urban,186.0,N
+SYN00362,Male,No,1,Graduate,No,2476.0,1573.0,360,1.0,Semiurban,104.0,Y
+SYN00363,Male,Yes,0,Graduate,No,2721.0,0.0,360,1.0,Rural,61.0,Y
+SYN00364,Male,Yes,2,Graduate,No,5695.0,0.0,360,0.0,Rural,63.0,N
+SYN00365,Male,No,0,Not Graduate,No,11755.0,1739.0,360,0.0,Rural,533.0,N
+SYN00366,Female,No,1,Graduate,No,5692.0,3712.0,360,1.0,Urban,300.0,Y
+SYN00367,Male,Yes,2,Graduate,No,3853.0,2038.0,360,1.0,Rural,145.0,Y
+SYN00368,Male,No,0,Not Graduate,No,6857.0,2459.0,360,1.0,Rural,173.0,Y
+SYN00369,Female,Yes,0,Not Graduate,,4147.0,2069.0,360,0.0,Semiurban,224.0,N
+SYN00370,Female,Yes,0,Graduate,No,3869.0,3053.0,240,1.0,Semiurban,298.0,Y
+SYN00371,Male,No,3+,Not Graduate,Yes,2895.0,1418.0,360,1.0,Semiurban,101.0,Y
+SYN00372,Male,Yes,2,Not Graduate,No,9454.0,0.0,360,1.0,Semiurban,139.0,Y
+SYN00373,Male,No,0,Graduate,No,1313.0,1452.0,180,1.0,Urban,38.0,Y
+SYN00374,Male,Yes,0,Not Graduate,No,6967.0,0.0,360,1.0,Urban,71.0,Y
+SYN00375,Male,No,0,Graduate,No,3708.0,0.0,240,1.0,Rural,134.0,Y
+SYN00376,Female,Yes,0,Graduate,No,3808.0,0.0,360,1.0,Rural,169.0,Y
+SYN00377,Male,Yes,3+,Graduate,No,10896.0,3837.0,240,1.0,Rural,,Y
+SYN00378,Male,Yes,2,Graduate,No,3271.0,1227.0,180,1.0,Semiurban,168.0,Y
+SYN00379,Female,Yes,0,Graduate,Yes,3327.0,1384.0,360,0.0,Urban,74.0,Y
+SYN00380,Male,No,2,Graduate,No,4380.0,974.0,360,1.0,Urban,237.0,Y
+SYN00381,Female,Yes,0,Graduate,No,5750.0,5515.0,360,1.0,Rural,242.0,Y
+SYN00382,Female,Yes,2,Graduate,No,3748.0,0.0,360,1.0,Semiurban,81.0,Y
+SYN00383,Male,Yes,0,Graduate,No,2128.0,2540.0,120,1.0,Rural,,Y
+SYN00384,Male,Yes,1,Graduate,No,3033.0,1022.0,360,1.0,Semiurban,48.0,Y
+SYN00385,Female,No,3+,Graduate,No,8872.0,1997.0,360,1.0,Semiurban,,Y
+SYN00386,Female,Yes,0,Graduate,No,4853.0,0.0,120,0.0,Rural,218.0,N
+SYN00387,Female,No,1,Graduate,No,5858.0,0.0,360,0.0,Urban,217.0,N
+SYN00388,Male,Yes,3+,Not Graduate,No,4102.0,3422.0,360,1.0,Rural,281.0,Y
+SYN00389,Female,No,0,Graduate,No,3362.0,0.0,360,0.0,Semiurban,80.0,N
+SYN00390,Male,Yes,0,Not Graduate,No,10816.0,0.0,360,1.0,Urban,133.0,Y
+SYN00391,Male,Yes,1,Graduate,No,4255.0,1199.0,360,1.0,Urban,206.0,Y
+SYN00392,Male,No,0,Graduate,No,3746.0,0.0,360,0.0,Rural,116.0,N
+SYN00393,Male,No,0,Not Graduate,Yes,8087.0,0.0,360,1.0,Semiurban,338.0,Y
+SYN00394,Male,No,0,Not Graduate,Yes,3258.0,3365.0,360,1.0,Rural,93.0,Y
+SYN00395,Male,Yes,2,Graduate,No,3473.0,1867.0,240,1.0,Rural,110.0,Y
+SYN00396,Female,Yes,0,Graduate,No,4699.0,2035.0,180,1.0,Semiurban,152.0,Y
+SYN00397,Male,No,0,Graduate,No,4676.0,0.0,360,0.0,Rural,,N
+SYN00398,Male,Yes,2,Graduate,No,5323.0,0.0,360,1.0,Rural,200.0,Y
+SYN00399,Male,No,0,Not Graduate,No,13304.0,1653.0,360,1.0,Urban,653.0,Y
+SYN00400,Male,Yes,2,Not Graduate,No,5531.0,1755.0,360,1.0,Rural,148.0,N
+SYN00401,Female,Yes,0,Graduate,Yes,1424.0,0.0,360,0.0,Urban,39.0,N
+SYN00402,Female,No,3+,Graduate,No,5504.0,1819.0,360,1.0,Urban,81.0,Y
+SYN00403,Male,No,1,Graduate,No,4764.0,1777.0,360,1.0,Semiurban,123.0,Y
+SYN00404,Female,Yes,0,Graduate,No,4778.0,2009.0,360,1.0,Rural,157.0,Y
+SYN00405,Female,Yes,2,Graduate,Yes,5287.0,0.0,180,1.0,Urban,163.0,Y
+SYN00406,Male,Yes,0,Graduate,Yes,4609.0,0.0,300,1.0,Semiurban,122.0,Y
+SYN00407,Female,Yes,0,Graduate,No,4554.0,0.0,360,1.0,Semiurban,104.0,Y
+SYN00408,Male,Yes,0,Graduate,No,6352.0,0.0,300,1.0,Urban,202.0,Y
+SYN00409,Female,Yes,1,Graduate,No,3565.0,1808.0,360,1.0,Rural,210.0,Y
+SYN00410,Male,No,0,Graduate,No,2911.0,1403.0,360,1.0,Rural,80.0,N
+SYN00411,Male,No,0,Not Graduate,No,21203.0,2771.0,360,,Urban,527.0,N
+SYN00412,Male,Yes,0,Graduate,No,3268.0,2177.0,360,1.0,Urban,189.0,Y
+SYN00413,Female,Yes,0,Graduate,No,4915.0,0.0,360,1.0,Rural,183.0,Y
+SYN00414,Male,Yes,0,Graduate,No,2213.0,0.0,180,1.0,Urban,86.0,Y
+SYN00415,Male,Yes,0,Graduate,No,4955.0,0.0,360,,Urban,86.0,Y
+SYN00416,Male,Yes,0,Graduate,No,2932.0,0.0,300,1.0,Rural,85.0,N
+SYN00417,Female,Yes,0,Graduate,No,3747.0,4192.0,360,1.0,Rural,329.0,Y
+SYN00418,Male,No,1,Graduate,No,7884.0,2540.0,300,1.0,Semiurban,247.0,Y
+SYN00419,Female,Yes,0,Not Graduate,No,5919.0,3970.0,180,1.0,Semiurban,248.0,Y
+SYN00420,Male,Yes,1,Graduate,No,6212.0,2280.0,300,1.0,Rural,378.0,Y
+SYN00421,Male,Yes,0,Graduate,No,1928.0,2081.0,360,0.0,Semiurban,56.0,N
+SYN00422,Male,No,0,Graduate,No,11713.0,0.0,180,1.0,Semiurban,406.0,Y
+SYN00423,Male,Yes,0,Not Graduate,No,2576.0,2010.0,360,0.0,Rural,182.0,N
+SYN00424,Male,Yes,0,Not Graduate,No,10039.0,0.0,360,1.0,Semiurban,153.0,Y
+SYN00425,Female,No,0,Graduate,No,7791.0,1009.0,360,1.0,Semiurban,308.0,Y
+SYN00426,Male,Yes,2,Graduate,No,6240.0,1526.0,360,1.0,Semiurban,205.0,Y
+SYN00427,Female,Yes,0,Graduate,No,3049.0,0.0,120,1.0,Semiurban,122.0,Y
+SYN00428,Male,No,0,Not Graduate,No,5043.0,0.0,360,1.0,Semiurban,211.0,Y
+SYN00429,Female,Yes,1,Graduate,No,3694.0,0.0,360,1.0,Semiurban,150.0,Y
+SYN00430,Female,Yes,0,Graduate,Yes,4743.0,1494.0,360,0.0,Semiurban,76.0,N
+SYN00431,Female,Yes,0,Graduate,No,4126.0,0.0,360,1.0,Rural,151.0,Y
+SYN00432,Male,Yes,0,Graduate,No,1687.0,0.0,360,0.0,Semiurban,71.0,N
+SYN00433,Female,No,0,Not Graduate,No,8192.0,0.0,360,1.0,Urban,260.0,Y
+SYN00434,Male,Yes,0,Graduate,,4489.0,1568.0,300,1.0,Urban,188.0,Y
+SYN00435,Male,Yes,2,Graduate,Yes,3669.0,3427.0,360,1.0,Urban,82.0,Y
+SYN00436,Male,Yes,3+,Graduate,No,3533.0,862.0,120,1.0,Rural,176.0,Y
+SYN00437,Male,Yes,0,Graduate,No,5593.0,0.0,360,0.0,Semiurban,65.0,N
+SYN00438,Female,Yes,1,Graduate,No,2990.0,0.0,360,0.0,Urban,63.0,N
+SYN00439,Male,Yes,2,Graduate,No,1514.0,1366.0,180,0.0,Rural,122.0,N
+SYN00440,Female,No,0,Not Graduate,No,5731.0,0.0,180,0.0,Urban,248.0,N
+SYN00441,Male,Yes,2,Graduate,Yes,6061.0,0.0,360,,Urban,271.0,Y
+SYN00442,Female,Yes,1,Graduate,No,4231.0,4508.0,360,1.0,Rural,233.0,Y
+SYN00443,Male,Yes,3+,Graduate,No,2633.0,0.0,360,0.0,Semiurban,43.0,Y
+SYN00444,Male,Yes,3+,Graduate,Yes,4888.0,0.0,360,1.0,Rural,132.0,Y
+SYN00445,Female,Yes,0,Graduate,No,2248.0,3933.0,360,0.0,Rural,84.0,Y
+SYN00446,Female,Yes,0,Graduate,No,2797.0,2781.0,360,1.0,Rural,226.0,Y
+SYN00447,Male,Yes,0,Graduate,No,3212.0,0.0,360,1.0,Urban,95.0,Y
+SYN00448,Male,No,0,Not Graduate,No,7129.0,0.0,360,1.0,Rural,172.0,Y
+SYN00449,Male,No,0,Graduate,No,3900.0,2559.0,360,1.0,Semiurban,83.0,Y
+SYN00450,Male,Yes,3+,Graduate,No,3737.0,0.0,360,1.0,Urban,,Y
+SYN00451,Female,Yes,0,Graduate,No,12424.0,0.0,360,1.0,Rural,501.0,Y
+SYN00452,Female,Yes,0,Not Graduate,No,5576.0,1946.0,180,1.0,Semiurban,260.0,Y
+SYN00453,Male,Yes,2,Graduate,No,5539.0,953.0,300,1.0,Rural,84.0,Y
+SYN00454,Male,Yes,0,Not Graduate,No,3886.0,4483.0,240,,Semiurban,131.0,Y
+SYN00455,Male,No,0,Not Graduate,Yes,3470.0,0.0,180,1.0,Semiurban,82.0,Y
+SYN00456,Female,No,3+,Graduate,No,1567.0,0.0,360,1.0,Urban,21.0,Y
+SYN00457,Male,No,0,Graduate,No,7588.0,1409.0,120,0.0,Rural,384.0,N
+SYN00458,,Yes,0,Graduate,No,5850.0,777.0,360,1.0,Semiurban,218.0,Y
+SYN00459,Male,No,0,Graduate,Yes,4274.0,0.0,360,1.0,Urban,57.0,Y
+SYN00460,Male,Yes,3+,Graduate,No,4365.0,3321.0,360,1.0,Urban,289.0,Y
+SYN00461,Male,Yes,0,Graduate,No,6755.0,0.0,360,1.0,Rural,155.0,Y
+SYN00462,Female,Yes,0,Graduate,No,2149.0,2873.0,360,1.0,Urban,93.0,Y
+SYN00463,Male,No,0,Graduate,No,3481.0,1908.0,360,1.0,Semiurban,161.0,Y
+SYN00464,Male,Yes,0,Graduate,No,2649.0,1610.0,360,1.0,Semiurban,45.0,Y
+SYN00465,Male,No,3+,Graduate,No,11336.0,1239.0,360,1.0,Urban,331.0,Y
+SYN00466,Male,Yes,0,Graduate,No,7243.0,5596.0,360,1.0,Semiurban,508.0,Y
+SYN00467,,No,3+,Graduate,Yes,1554.0,0.0,360,1.0,Urban,66.0,Y
+SYN00468,Male,Yes,0,Not Graduate,No,2193.0,0.0,360,1.0,Rural,48.0,Y
+SYN00469,Male,Yes,0,Graduate,No,4376.0,4011.0,360,1.0,Rural,272.0,Y
+SYN00470,Male,No,2,Graduate,No,3691.0,0.0,360,1.0,Urban,,Y
+SYN00471,Male,Yes,0,Graduate,No,2411.0,0.0,360,1.0,Semiurban,71.0,Y
+SYN00472,Male,Yes,0,Graduate,No,12362.0,0.0,360,,Semiurban,234.0,Y
+SYN00473,Male,Yes,2,Graduate,No,5466.0,1920.0,360,1.0,Rural,222.0,Y
+SYN00474,Male,Yes,0,Graduate,No,5928.0,1939.0,360,1.0,Semiurban,126.0,N
+SYN00475,Male,Yes,0,Graduate,No,3308.0,8938.0,360,1.0,Semiurban,526.0,Y
+SYN00476,Male,Yes,3+,Graduate,No,6709.0,0.0,360,1.0,Rural,275.0,Y
+SYN00477,Male,Yes,0,Graduate,No,3865.0,0.0,360,0.0,Urban,84.0,N
+SYN00478,Male,No,0,Graduate,No,4058.0,2720.0,360,1.0,Semiurban,252.0,Y
+SYN00479,,Yes,0,Graduate,Yes,6345.0,0.0,360,1.0,Urban,85.0,Y
+SYN00480,Male,Yes,0,Graduate,No,2070.0,0.0,360,1.0,Semiurban,74.0,Y
+SYN00481,Male,Yes,0,Graduate,No,10389.0,0.0,360,,Semiurban,207.0,N
+SYN00482,Male,Yes,1,Graduate,No,5121.0,2107.0,360,1.0,Rural,107.0,Y
+SYN00483,Male,Yes,0,Graduate,No,8870.0,0.0,360,1.0,Semiurban,299.0,Y
+SYN00484,Male,No,1,Graduate,No,2731.0,0.0,360,0.0,Urban,72.0,N
+SYN00485,Male,No,0,Graduate,Yes,2947.0,0.0,240,1.0,Rural,84.0,Y
+SYN00486,Male,Yes,0,Graduate,No,2615.0,0.0,360,1.0,Rural,74.0,N
+SYN00487,Male,Yes,0,Not Graduate,No,5298.0,0.0,360,1.0,Semiurban,,Y
+SYN00488,Male,Yes,1,Graduate,No,4832.0,2071.0,360,1.0,Rural,81.0,Y
+SYN00489,Male,Yes,0,Graduate,No,3706.0,0.0,360,1.0,Urban,115.0,Y
+SYN00490,Female,Yes,0,Graduate,Yes,2816.0,0.0,300,1.0,Semiurban,90.0,Y
+SYN00491,Male,No,2,Not Graduate,No,2482.0,1790.0,360,1.0,Urban,50.0,Y
+SYN00492,Male,Yes,1,Graduate,Yes,4563.0,2267.0,360,1.0,Urban,159.0,Y
+SYN00493,Male,Yes,0,Graduate,No,3704.0,0.0,360,1.0,Rural,116.0,Y
+SYN00494,Female,Yes,3+,Not Graduate,No,3318.0,0.0,360,0.0,Rural,109.0,N
+SYN00495,Male,Yes,0,Graduate,No,10133.0,0.0,360,1.0,Urban,395.0,Y
+SYN00496,Male,Yes,0,Not Graduate,No,4487.0,875.0,360,1.0,Urban,133.0,Y
+SYN00497,Male,Yes,0,Graduate,Yes,8822.0,0.0,360,1.0,Rural,258.0,Y
+SYN00498,Male,No,0,Graduate,Yes,3581.0,0.0,180,1.0,Urban,108.0,Y
+SYN00499,Male,Yes,0,Graduate,No,5284.0,1212.0,360,1.0,Urban,136.0,Y
+SYN00500,Female,Yes,2,Graduate,No,4547.0,0.0,360,1.0,Urban,54.0,N
+SYN00501,Female,Yes,0,Not Graduate,No,2001.0,0.0,360,1.0,Urban,20.0,Y
+SYN00502,Female,No,2,Graduate,No,9549.0,0.0,360,1.0,Urban,375.0,Y
+SYN00503,Male,Yes,3+,Not Graduate,No,4370.0,2893.0,360,0.0,Rural,124.0,N
+SYN00504,Male,No,1,Graduate,Yes,6790.0,1518.0,360,1.0,Semiurban,266.0,Y
+SYN00505,Female,No,1,Graduate,No,3210.0,1606.0,360,1.0,Semiurban,145.0,Y
+SYN00506,Male,Yes,1,Not Graduate,No,4305.0,2614.0,360,1.0,Rural,166.0,N
+SYN00507,Female,No,3+,Graduate,No,3031.0,0.0,360,1.0,Semiurban,119.0,Y
+SYN00508,Male,Yes,0,Not Graduate,No,8673.0,1351.0,360,1.0,Rural,345.0,Y
+SYN00509,Male,No,0,Graduate,No,5463.0,3635.0,360,1.0,Semiurban,98.0,Y
+SYN00510,Male,Yes,0,Graduate,No,5617.0,3109.0,360,0.0,Semiurban,324.0,N
+SYN00511,Female,No,0,Graduate,No,9220.0,2699.0,360,1.0,Semiurban,331.0,Y
+SYN00512,Male,Yes,0,Graduate,No,8335.0,0.0,180,0.0,Rural,185.0,N
+SYN00513,Male,Yes,1,Graduate,No,6855.0,0.0,360,0.0,Rural,243.0,N
+SYN00514,Male,Yes,0,Graduate,No,2296.0,3932.0,360,1.0,Rural,212.0,Y
+SYN00515,Male,No,3+,Graduate,No,3302.0,0.0,360,0.0,Urban,69.0,N
+SYN00516,Male,Yes,0,Graduate,No,2830.0,3312.0,360,1.0,Semiurban,273.0,Y
+SYN00517,Female,Yes,0,Not Graduate,No,6726.0,0.0,360,1.0,Rural,220.0,Y
+SYN00518,Male,No,0,Graduate,No,5091.0,0.0,360,1.0,Urban,159.0,Y
+SYN00519,Female,No,0,Graduate,No,2333.0,1741.0,360,1.0,Rural,51.0,Y
+SYN00520,Female,Yes,0,Not Graduate,No,4254.0,2401.0,360,1.0,Urban,132.0,Y
+SYN00521,Male,Yes,0,Graduate,No,2215.0,1710.0,240,,Urban,101.0,N
+SYN00522,Male,Yes,0,Graduate,No,4552.0,0.0,360,1.0,Rural,146.0,Y
+SYN00523,Male,No,0,Graduate,No,2043.0,904.0,360,1.0,Urban,82.0,Y
+SYN00524,Male,Yes,0,Graduate,No,6090.0,1524.0,180,1.0,Semiurban,279.0,Y
+SYN00525,Male,No,0,Graduate,No,5648.0,5555.0,360,1.0,Semiurban,215.0,Y
+SYN00526,Female,Yes,0,Graduate,No,12137.0,1461.0,360,1.0,Rural,470.0,Y
+SYN00527,Female,Yes,0,Graduate,No,7143.0,1773.0,240,1.0,Semiurban,344.0,Y
+SYN00528,Female,Yes,0,Graduate,,3784.0,0.0,360,0.0,Semiurban,139.0,Y
+SYN00529,Male,Yes,0,Graduate,No,7038.0,2364.0,360,1.0,Rural,348.0,Y
+SYN00530,Male,No,0,Graduate,No,2324.0,1383.0,360,,Semiurban,152.0,Y
+SYN00531,Female,Yes,2,Graduate,No,2889.0,1821.0,360,1.0,Rural,61.0,Y
+SYN00532,Male,Yes,3+,Graduate,No,5522.0,0.0,300,1.0,Rural,190.0,Y
+SYN00533,Male,No,3+,Not Graduate,No,1589.0,1409.0,360,0.0,Semiurban,132.0,N
+SYN00534,Male,No,0,Graduate,No,4589.0,2964.0,360,1.0,Rural,227.0,Y
+SYN00535,Male,No,0,Graduate,,2807.0,3014.0,120,1.0,Semiurban,102.0,Y
+SYN00536,Male,Yes,0,Graduate,,4918.0,3386.0,360,1.0,Urban,373.0,Y
+SYN00537,Male,Yes,2,Graduate,No,2727.0,0.0,240,0.0,Urban,44.0,N
+SYN00538,Male,No,2,Graduate,No,5780.0,0.0,360,1.0,Semiurban,126.0,Y
+SYN00539,Female,Yes,2,Graduate,No,4720.0,3386.0,360,1.0,Urban,130.0,Y
+SYN00540,Female,Yes,2,Not Graduate,No,9416.0,0.0,360,1.0,Semiurban,247.0,Y
+SYN00541,Male,No,0,Graduate,No,4691.0,1290.0,360,1.0,Semiurban,147.0,Y
+SYN00542,Female,Yes,2,Not Graduate,No,3183.0,1904.0,360,1.0,Semiurban,138.0,Y
+SYN00543,Female,Yes,2,Graduate,No,4132.0,4077.0,360,,Urban,349.0,Y
+SYN00544,Male,No,0,Graduate,Yes,2387.0,0.0,360,1.0,Rural,64.0,Y
+SYN00545,Male,Yes,3+,Graduate,,5728.0,4185.0,360,0.0,Semiurban,278.0,N
+SYN00546,Male,Yes,0,Graduate,No,6279.0,2959.0,360,1.0,Urban,379.0,Y
+SYN00547,Male,Yes,3+,Not Graduate,No,16068.0,0.0,180,0.0,Semiurban,621.0,N
+SYN00548,Female,Yes,2,Not Graduate,No,3426.0,2549.0,120,1.0,Semiurban,110.0,Y
+SYN00549,Male,Yes,0,Not Graduate,No,4089.0,1074.0,180,1.0,Semiurban,54.0,Y
+SYN00550,Male,No,1,Graduate,Yes,3506.0,950.0,180,1.0,Semiurban,143.0,Y
+SYN00551,Male,No,0,Not Graduate,No,5198.0,0.0,360,1.0,Urban,206.0,Y
+SYN00552,Male,Yes,2,Graduate,No,5658.0,0.0,360,1.0,Rural,166.0,Y
+SYN00553,Female,Yes,2,Not Graduate,No,4552.0,3139.0,360,1.0,Semiurban,134.0,Y
+SYN00554,Male,No,1,Graduate,No,8048.0,0.0,360,1.0,Urban,289.0,N
+SYN00555,Male,Yes,2,Graduate,No,3434.0,2607.0,360,1.0,Rural,202.0,Y
+SYN00556,Male,Yes,0,Graduate,No,7655.0,1221.0,360,1.0,Semiurban,264.0,Y
+SYN00557,Male,Yes,0,Graduate,No,6120.0,0.0,360,0.0,Semiurban,246.0,N
+SYN00558,Male,No,0,Graduate,No,4647.0,941.0,360,1.0,Semiurban,209.0,Y
+SYN00559,Male,Yes,0,Not Graduate,No,3994.0,734.0,360,1.0,Semiurban,158.0,Y
+SYN00560,Male,No,0,Not Graduate,No,15730.0,2894.0,360,1.0,Semiurban,620.0,Y
+SYN00561,Male,Yes,0,Not Graduate,No,3107.0,1371.0,360,1.0,Urban,149.0,Y
+SYN00562,Female,Yes,0,Graduate,Yes,5426.0,3091.0,360,1.0,Urban,242.0,Y
+SYN00563,Male,Yes,0,Graduate,No,3213.0,0.0,360,1.0,Rural,84.0,Y
+SYN00564,Male,Yes,2,Graduate,Yes,11416.0,0.0,360,1.0,Semiurban,398.0,Y
+SYN00565,Male,Yes,0,Graduate,No,7284.0,2684.0,360,1.0,Semiurban,313.0,Y
+SYN00566,Female,Yes,2,Graduate,No,3330.0,0.0,360,1.0,Urban,90.0,Y
+SYN00567,Male,Yes,0,Graduate,No,6041.0,0.0,180,1.0,Rural,87.0,Y
+SYN00568,Male,Yes,0,Graduate,No,5318.0,0.0,120,0.0,Urban,184.0,N
+SYN00569,Male,Yes,0,Graduate,No,3611.0,1579.0,360,1.0,Urban,169.0,Y
+SYN00570,Male,Yes,0,Graduate,No,6830.0,0.0,180,1.0,Urban,150.0,N
+SYN00571,Female,No,0,Graduate,No,5680.0,5365.0,360,1.0,Rural,248.0,Y
+SYN00572,Male,Yes,0,Graduate,No,5207.0,0.0,120,1.0,Semiurban,97.0,N
+SYN00573,Female,No,0,Not Graduate,No,4578.0,2420.0,360,1.0,Urban,306.0,Y
+SYN00574,Female,No,0,Graduate,No,5800.0,0.0,300,1.0,Urban,233.0,Y
+SYN00575,Male,Yes,1,Not Graduate,No,5243.0,0.0,360,1.0,Semiurban,155.0,Y
+SYN00576,Female,No,0,Graduate,No,4815.0,2320.0,360,1.0,Semiurban,172.0,Y
+SYN00577,Male,No,2,Graduate,Yes,3393.0,2416.0,120,1.0,Semiurban,208.0,N
+SYN00578,Female,Yes,0,Graduate,No,10904.0,0.0,120,0.0,Urban,310.0,N
+SYN00579,Male,Yes,3+,Not Graduate,No,2765.0,1363.0,360,1.0,Rural,182.0,Y
+SYN00580,Male,Yes,2,Graduate,Yes,5790.0,3177.0,360,1.0,Rural,107.0,Y
+SYN00581,Male,Yes,3+,Graduate,No,3983.0,0.0,360,1.0,Semiurban,45.0,Y
+SYN00582,Male,Yes,2,Graduate,No,11269.0,2541.0,360,1.0,Urban,413.0,Y
+SYN00583,Male,No,0,Graduate,No,2976.0,0.0,360,1.0,Semiurban,51.0,Y
+SYN00584,Female,No,0,Graduate,No,3237.0,2367.0,180,0.0,Semiurban,175.0,N
+SYN00585,Male,Yes,0,Graduate,No,2879.0,0.0,360,1.0,Urban,108.0,Y
+SYN00586,,No,2,Graduate,No,5496.0,2103.0,360,1.0,Urban,113.0,Y
+SYN00587,Male,Yes,1,Graduate,Yes,2353.0,0.0,360,1.0,Rural,60.0,Y
+SYN00588,Male,No,0,Graduate,No,3680.0,1380.0,360,1.0,Semiurban,173.0,Y
+SYN00589,Male,Yes,3+,Graduate,No,1594.0,1957.0,360,1.0,Rural,139.0,Y
+SYN00590,Female,No,0,Not Graduate,No,5272.0,2724.0,120,0.0,Semiurban,219.0,N
+SYN00591,Male,No,1,Not Graduate,No,3641.0,2437.0,300,1.0,Semiurban,105.0,Y
+SYN00592,Male,Yes,1,Graduate,Yes,2222.0,1362.0,300,1.0,Urban,109.0,Y
+SYN00593,Male,Yes,0,Graduate,No,8045.0,0.0,180,1.0,Semiurban,208.0,Y
+SYN00594,Male,No,1,Graduate,No,2431.0,0.0,240,1.0,Urban,90.0,Y
+SYN00595,Male,Yes,2,Graduate,No,6964.0,0.0,360,1.0,Semiurban,205.0,Y
+SYN00596,Female,Yes,0,Graduate,No,3293.0,4256.0,180,1.0,Urban,,Y
+SYN00597,Male,No,0,Graduate,No,10413.0,4924.0,360,1.0,Semiurban,558.0,Y
+SYN00598,Female,Yes,0,Not Graduate,No,6801.0,2137.0,360,1.0,Semiurban,251.0,Y
+SYN00599,Male,Yes,1,Graduate,,2824.0,1710.0,360,1.0,Urban,74.0,Y
+SYN00600,Male,Yes,0,Not Graduate,Yes,2956.0,3926.0,360,0.0,Urban,204.0,N
+SYN00601,Female,Yes,3+,Graduate,No,6328.0,0.0,240,1.0,Rural,273.0,N
+SYN00602,Female,No,2,Graduate,No,4100.0,0.0,180,1.0,Urban,142.0,Y
+SYN00603,Female,Yes,0,Graduate,No,4296.0,1192.0,300,1.0,Urban,112.0,Y
+SYN00604,Female,Yes,0,Graduate,Yes,8832.0,0.0,360,1.0,Urban,308.0,Y
+SYN00605,Female,Yes,1,Not Graduate,No,3215.0,0.0,360,1.0,Semiurban,64.0,Y
+SYN00606,Female,No,1,Graduate,No,4893.0,1972.0,360,1.0,Semiurban,199.0,Y
+SYN00607,Male,Yes,0,Graduate,No,7535.0,3416.0,360,1.0,Urban,311.0,Y
+SYN00608,Female,No,0,Graduate,No,7006.0,2921.0,360,1.0,Semiurban,185.0,Y
+SYN00609,Male,No,0,Not Graduate,No,4316.0,0.0,360,1.0,Semiurban,96.0,Y
+SYN00610,Male,No,3+,Graduate,No,4046.0,761.0,360,1.0,Urban,207.0,Y
+SYN00611,Male,No,0,Not Graduate,Yes,1960.0,0.0,300,0.0,Rural,37.0,Y
+SYN00612,Female,No,2,Not Graduate,No,2757.0,2828.0,360,1.0,Rural,212.0,Y
+SYN00613,Female,No,0,Graduate,Yes,5482.0,0.0,360,1.0,Urban,183.0,Y
+SYN00614,Male,Yes,3+,Graduate,No,4364.0,1440.0,180,1.0,Semiurban,166.0,Y
+SYN00615,Female,No,0,Graduate,No,4854.0,1313.0,360,1.0,Urban,91.0,Y
+SYN00616,Female,Yes,0,Not Graduate,No,7861.0,2020.0,360,1.0,Urban,170.0,Y
+SYN00617,Male,Yes,3+,Graduate,No,2582.0,0.0,180,1.0,Semiurban,42.0,Y
+SYN00618,Male,No,3+,Graduate,No,4154.0,5493.0,360,0.0,Semiurban,295.0,N
+SYN00619,Male,No,0,Graduate,No,5138.0,0.0,360,1.0,Semiurban,226.0,Y
+SYN00620,Female,No,0,Graduate,No,3288.0,2600.0,240,1.0,Urban,240.0,Y
+SYN00621,Male,Yes,0,Graduate,No,9564.0,0.0,120,1.0,Urban,104.0,Y
+SYN00622,Female,Yes,0,Graduate,No,7364.0,0.0,360,1.0,Rural,144.0,Y
+SYN00623,Male,Yes,0,Graduate,Yes,5405.0,2439.0,180,1.0,Rural,122.0,Y
+SYN00624,Female,Yes,2,Graduate,No,11466.0,2326.0,360,1.0,Urban,609.0,Y
+SYN00625,Male,Yes,0,Graduate,No,2210.0,4646.0,360,1.0,Semiurban,125.0,Y
+SYN00626,Female,Yes,1,Graduate,No,4657.0,0.0,360,1.0,Semiurban,79.0,Y
+SYN00627,Male,Yes,0,Not Graduate,No,5615.0,1176.0,360,1.0,Semiurban,215.0,Y
+SYN00628,Male,No,0,Graduate,No,2959.0,0.0,360,1.0,Semiurban,87.0,Y
+SYN00629,Female,Yes,1,Graduate,No,5434.0,0.0,360,1.0,Rural,97.0,Y
+SYN00630,Female,No,0,Not Graduate,No,2688.0,2339.0,360,1.0,Urban,168.0,Y
+SYN00631,Female,Yes,1,Graduate,No,6603.0,0.0,300,1.0,Semiurban,88.0,Y
+SYN00632,Male,Yes,0,Graduate,No,7934.0,2195.0,360,1.0,Rural,108.0,Y
+SYN00633,Male,Yes,3+,Graduate,,5357.0,0.0,360,1.0,Urban,69.0,Y
+SYN00634,Male,Yes,2,Not Graduate,No,1851.0,0.0,360,1.0,Urban,42.0,Y
+SYN00635,Male,No,2,Graduate,No,2883.0,728.0,360,1.0,Rural,159.0,Y
+SYN00636,Male,Yes,0,Graduate,No,6200.0,0.0,300,1.0,Rural,181.0,Y
+SYN00637,Female,Yes,0,Graduate,Yes,4725.0,1431.0,360,1.0,Semiurban,224.0,Y
+SYN00638,Female,No,0,Graduate,No,1216.0,1104.0,180,0.0,Rural,49.0,N
+SYN00639,Female,No,0,Graduate,No,8703.0,0.0,360,0.0,Semiurban,306.0,Y
+SYN00640,Female,Yes,0,Graduate,No,5006.0,2571.0,360,1.0,Urban,332.0,Y
+SYN00641,Female,Yes,0,Not Graduate,No,3104.0,0.0,360,1.0,Semiurban,70.0,Y
+SYN00642,Male,Yes,0,Not Graduate,No,7688.0,0.0,360,1.0,Rural,346.0,Y
+SYN00643,Male,Yes,0,Graduate,No,3332.0,0.0,300,1.0,Rural,108.0,Y
+SYN00644,Male,Yes,0,Graduate,No,3314.0,3280.0,360,1.0,Urban,239.0,Y
+SYN00645,Female,Yes,0,Not Graduate,No,5592.0,1321.0,360,1.0,Urban,130.0,Y
+SYN00646,Male,No,0,Graduate,No,11390.0,1993.0,360,1.0,Rural,435.0,Y
+SYN00647,Male,Yes,1,Graduate,No,10528.0,3084.0,360,1.0,Urban,380.0,Y
+SYN00648,Male,Yes,0,Not Graduate,No,5596.0,0.0,240,1.0,Urban,243.0,Y
+SYN00649,Male,Yes,0,Graduate,,5891.0,1941.0,360,1.0,Rural,326.0,Y
+SYN00650,Male,No,0,Not Graduate,No,6945.0,1612.0,360,1.0,Semiurban,204.0,Y
+SYN00651,Female,Yes,2,Graduate,No,2494.0,1869.0,360,0.0,Urban,188.0,N
+SYN00652,Male,No,0,Graduate,No,6452.0,1555.0,360,1.0,Urban,328.0,Y
+SYN00653,Male,No,1,Not Graduate,No,3239.0,2141.0,360,1.0,Urban,165.0,Y
+SYN00654,Female,Yes,3+,Graduate,No,5482.0,0.0,360,1.0,Rural,71.0,Y
+SYN00655,Male,Yes,0,Graduate,No,4172.0,1699.0,360,1.0,Semiurban,92.0,Y
+SYN00656,Female,Yes,3+,Graduate,No,6007.0,2312.0,360,1.0,Urban,106.0,Y
+SYN00657,Male,Yes,2,Graduate,No,4959.0,5417.0,360,1.0,Semiurban,143.0,Y
+SYN00658,Male,No,0,Graduate,No,1006.0,0.0,300,0.0,Urban,44.0,N
+SYN00659,Male,Yes,0,Graduate,Yes,5113.0,4951.0,120,1.0,Urban,175.0,Y
+SYN00660,Male,No,1,Graduate,No,6445.0,0.0,360,1.0,Urban,220.0,Y
+SYN00661,Female,Yes,3+,Graduate,Yes,5843.0,4870.0,360,1.0,Semiurban,346.0,Y
+SYN00662,Male,Yes,0,Graduate,No,4441.0,2908.0,360,0.0,Urban,236.0,N
+SYN00663,Male,Yes,0,Not Graduate,No,10626.0,0.0,180,1.0,Semiurban,183.0,Y
+SYN00664,Male,No,1,Graduate,No,5463.0,1934.0,360,0.0,Semiurban,224.0,Y
+SYN00665,Female,No,0,Graduate,No,5819.0,0.0,120,1.0,Semiurban,186.0,Y
+SYN00666,Female,Yes,2,Graduate,No,7881.0,2075.0,360,1.0,Urban,298.0,Y
+SYN00667,Female,Yes,0,Graduate,No,5604.0,3130.0,360,0.0,Urban,144.0,N
+SYN00668,Male,No,1,Graduate,No,2984.0,0.0,360,1.0,Urban,105.0,Y
+SYN00669,Male,Yes,2,Graduate,No,1381.0,1706.0,180,1.0,Semiurban,39.0,Y
+SYN00670,Male,No,1,Graduate,No,3683.0,0.0,360,0.0,Rural,113.0,N
+SYN00671,Male,Yes,1,Not Graduate,No,6840.0,3282.0,360,1.0,Urban,256.0,Y
+SYN00672,Female,Yes,2,Not Graduate,Yes,3918.0,3687.0,360,1.0,Rural,143.0,Y
+SYN00673,Female,Yes,2,Graduate,Yes,6978.0,0.0,360,0.0,Rural,267.0,Y
+SYN00674,Male,Yes,2,Not Graduate,No,5036.0,1430.0,360,0.0,Urban,104.0,N
+SYN00675,Male,Yes,0,Not Graduate,No,8902.0,2416.0,360,0.0,Urban,483.0,N
+SYN00676,Female,Yes,1,Graduate,Yes,4034.0,4289.0,360,0.0,Urban,341.0,N
+SYN00677,Male,No,0,Graduate,No,5906.0,3544.0,360,1.0,Urban,214.0,Y
+SYN00678,Male,Yes,2,Graduate,Yes,6021.0,1069.0,300,0.0,Semiurban,147.0,Y
+SYN00679,Male,Yes,1,Graduate,No,9905.0,1751.0,360,1.0,Urban,173.0,Y
+SYN00680,Male,Yes,0,Graduate,No,1992.0,0.0,360,1.0,Rural,84.0,Y
+SYN00681,Male,Yes,0,Graduate,No,3717.0,0.0,120,1.0,Semiurban,119.0,Y
+SYN00682,Male,Yes,0,Graduate,No,7146.0,4457.0,360,1.0,Rural,,Y
+SYN00683,Male,Yes,1,Not Graduate,No,10127.0,0.0,360,1.0,Rural,282.0,Y
+SYN00684,Male,Yes,0,Not Graduate,No,5271.0,889.0,360,0.0,Semiurban,80.0,N
+SYN00685,Male,Yes,0,Graduate,Yes,4039.0,0.0,360,1.0,Rural,121.0,N
+SYN00686,Male,No,2,Graduate,No,6826.0,2307.0,360,1.0,Rural,254.0,Y
+SYN00687,Female,Yes,2,Graduate,No,7218.0,2725.0,360,1.0,Semiurban,128.0,Y
+SYN00688,Female,No,0,Graduate,No,3906.0,2487.0,360,1.0,Urban,246.0,Y
+SYN00689,Male,Yes,0,Not Graduate,No,5515.0,0.0,360,1.0,Semiurban,106.0,Y
+SYN00690,Male,Yes,3+,Not Graduate,Yes,8436.0,828.0,360,1.0,Urban,268.0,Y
+SYN00691,Female,No,1,Not Graduate,No,12031.0,3620.0,360,1.0,Semiurban,507.0,Y
+SYN00692,Male,Yes,1,Not Graduate,No,6777.0,1709.0,180,1.0,Semiurban,371.0,Y
+SYN00693,Male,No,0,Not Graduate,No,4779.0,2881.0,360,1.0,Semiurban,209.0,N
+SYN00694,Female,Yes,0,Graduate,No,4550.0,1031.0,360,1.0,Rural,235.0,Y
+SYN00695,Male,Yes,0,Graduate,No,6178.0,0.0,360,1.0,Urban,139.0,Y
+SYN00696,Female,No,1,Graduate,No,4412.0,2249.0,180,1.0,Semiurban,267.0,Y
+SYN00697,Male,Yes,0,Graduate,No,5140.0,0.0,300,1.0,Semiurban,94.0,Y
+SYN00698,Male,Yes,0,Graduate,Yes,2755.0,0.0,360,1.0,Rural,96.0,Y
+SYN00699,Male,No,1,Graduate,No,8942.0,2029.0,240,1.0,Semiurban,144.0,Y
+SYN00700,Male,No,3+,Not Graduate,Yes,2644.0,1161.0,360,1.0,Urban,169.0,Y
+SYN00701,Male,No,2,Graduate,No,3767.0,2573.0,360,1.0,Semiurban,275.0,Y
+SYN00702,Male,Yes,0,Not Graduate,No,4909.0,2947.0,360,1.0,Urban,200.0,N
+SYN00703,,Yes,0,Not Graduate,No,12651.0,3803.0,180,1.0,Rural,466.0,Y
+SYN00704,Male,No,0,Graduate,No,3784.0,0.0,360,1.0,Semiurban,117.0,Y
+SYN00705,Male,Yes,0,Graduate,No,3351.0,3177.0,360,1.0,Semiurban,128.0,Y
+SYN00706,Female,No,0,Graduate,No,3550.0,3946.0,360,0.0,Semiurban,252.0,N
+SYN00707,Female,Yes,0,Graduate,No,10716.0,879.0,360,1.0,Rural,399.0,Y
+SYN00708,Male,Yes,1,Graduate,No,1146.0,2714.0,360,1.0,Rural,110.0,Y
+SYN00709,Male,No,2,Not Graduate,No,2832.0,3227.0,360,0.0,Semiurban,92.0,Y
+SYN00710,Female,Yes,3+,Graduate,No,18318.0,1756.0,360,1.0,Rural,847.0,Y
+SYN00711,Male,Yes,0,Graduate,No,6282.0,1091.0,360,1.0,Semiurban,103.0,Y
+SYN00712,Female,Yes,0,Graduate,No,2689.0,3202.0,360,0.0,Rural,189.0,N
+SYN00713,Female,No,0,Graduate,No,4578.0,1097.0,360,1.0,Rural,77.0,Y
+SYN00714,Female,No,0,Graduate,No,4835.0,0.0,360,0.0,Urban,73.0,N
+SYN00715,Male,Yes,0,Graduate,No,7137.0,1959.0,360,1.0,Urban,97.0,Y
+SYN00716,Male,Yes,0,Graduate,No,11728.0,0.0,360,1.0,Urban,266.0,Y
+SYN00717,Male,No,2,Graduate,No,5678.0,1461.0,360,1.0,Urban,231.0,Y
+SYN00718,Male,Yes,0,Graduate,No,3569.0,1419.0,240,1.0,Semiurban,141.0,Y
+SYN00719,Female,Yes,3+,Graduate,No,6929.0,2100.0,240,0.0,Urban,303.0,N
+SYN00720,Male,Yes,0,Graduate,No,3297.0,0.0,360,,Semiurban,111.0,Y
+SYN00721,Male,Yes,0,Graduate,No,2789.0,6271.0,360,1.0,Urban,135.0,Y
+SYN00722,Male,No,0,Graduate,No,1939.0,940.0,360,1.0,Urban,35.0,Y
+SYN00723,Female,No,0,Graduate,No,2138.0,0.0,360,1.0,Semiurban,68.0,Y
+SYN00724,Male,No,0,Graduate,No,2986.0,1161.0,360,1.0,Semiurban,136.0,Y
+SYN00725,Male,Yes,3+,Graduate,No,2594.0,0.0,360,1.0,Semiurban,76.0,Y
+SYN00726,,Yes,0,Graduate,No,5468.0,1250.0,360,1.0,Rural,125.0,Y
+SYN00727,Male,Yes,0,Graduate,No,2567.0,0.0,240,0.0,Rural,99.0,N
+SYN00728,Male,Yes,1,Graduate,Yes,971.0,1488.0,360,1.0,Semiurban,31.0,Y
+SYN00729,Male,Yes,0,Not Graduate,No,2774.0,1923.0,120,1.0,Urban,151.0,Y
+SYN00730,Male,Yes,1,Graduate,No,3693.0,2349.0,360,1.0,Urban,86.0,Y
+SYN00731,Male,Yes,0,Not Graduate,No,3454.0,0.0,360,1.0,Rural,114.0,N
+SYN00732,Male,Yes,2,Graduate,No,9994.0,1992.0,360,1.0,Semiurban,295.0,Y
+SYN00733,Male,No,0,Graduate,Yes,3440.0,1028.0,360,1.0,Rural,,Y
+SYN00734,Male,Yes,0,Graduate,No,7262.0,0.0,360,1.0,Semiurban,86.0,Y
+SYN00735,Male,Yes,1,Not Graduate,No,4631.0,0.0,120,0.0,Urban,136.0,N
+SYN00736,Male,No,2,Not Graduate,No,4577.0,0.0,180,0.0,Semiurban,69.0,N
+SYN00737,Male,No,0,Graduate,No,3079.0,1403.0,360,0.0,Rural,,N
+SYN00738,Male,No,1,Not Graduate,No,4540.0,0.0,360,0.0,Rural,64.0,N
+SYN00739,Male,Yes,0,Graduate,Yes,3189.0,1964.0,360,1.0,Urban,65.0,Y
+SYN00740,Male,No,0,Graduate,Yes,5090.0,3820.0,360,1.0,Semiurban,311.0,Y
+SYN00741,,Yes,0,Graduate,No,4154.0,2166.0,360,0.0,Urban,77.0,N
+SYN00742,Female,Yes,1,Not Graduate,No,2915.0,1808.0,360,0.0,Rural,84.0,N
+SYN00743,Male,Yes,0,Graduate,No,7677.0,1293.0,360,0.0,Urban,349.0,N
+SYN00744,Male,Yes,1,Not Graduate,No,5787.0,0.0,180,1.0,Rural,222.0,Y
+SYN00745,Male,Yes,0,Graduate,No,3737.0,1194.0,360,1.0,Urban,197.0,Y
+SYN00746,Male,Yes,2,Graduate,No,5028.0,0.0,360,0.0,Semiurban,108.0,N
+SYN00747,Male,No,2,Graduate,Yes,4483.0,0.0,360,0.0,Semiurban,128.0,N
+SYN00748,Female,Yes,0,Not Graduate,No,3030.0,790.0,240,1.0,Urban,142.0,Y
+SYN00749,Female,Yes,0,Graduate,No,4843.0,0.0,360,0.0,Rural,72.0,N
+SYN00750,Male,Yes,0,Graduate,No,3427.0,0.0,360,1.0,Rural,121.0,Y
+SYN00751,Male,Yes,2,Graduate,No,2915.0,3133.0,360,0.0,Rural,81.0,Y
+SYN00752,Male,Yes,0,Graduate,No,2077.0,0.0,360,1.0,Semiurban,87.0,Y
+SYN00753,Male,Yes,0,Graduate,No,3908.0,0.0,360,0.0,Rural,,N
+SYN00754,Male,Yes,0,Graduate,Yes,6207.0,1174.0,360,1.0,Semiurban,201.0,Y
+SYN00755,Male,No,2,Graduate,No,3303.0,1863.0,360,1.0,Semiurban,139.0,Y
+SYN00756,,No,0,Graduate,No,16487.0,1227.0,180,1.0,Semiurban,290.0,Y
+SYN00757,Female,Yes,0,Graduate,No,7280.0,0.0,360,1.0,Semiurban,161.0,Y
+SYN00758,Male,Yes,3+,Not Graduate,Yes,8975.0,2991.0,360,1.0,Urban,424.0,Y
+SYN00759,Male,No,0,Graduate,No,6958.0,4181.0,360,0.0,Semiurban,322.0,Y
+SYN00760,Female,No,2,Not Graduate,No,11807.0,0.0,360,1.0,Urban,337.0,Y
+SYN00761,Male,Yes,0,Not Graduate,Yes,3154.0,0.0,360,0.0,Urban,53.0,N
+SYN00762,Male,No,0,Graduate,No,1299.0,0.0,120,1.0,Urban,44.0,Y
+SYN00763,Male,No,2,Graduate,No,3740.0,1573.0,360,1.0,Urban,126.0,Y
+SYN00764,Female,No,1,Graduate,No,6180.0,0.0,360,1.0,Rural,101.0,Y
+SYN00765,Male,Yes,1,Graduate,Yes,5043.0,1647.0,360,1.0,Semiurban,288.0,Y
+SYN00766,Male,Yes,0,Graduate,No,5365.0,2286.0,360,,Urban,212.0,Y
+SYN00767,Male,Yes,0,Graduate,No,9049.0,0.0,120,1.0,Rural,258.0,Y
+SYN00768,Male,Yes,0,Graduate,No,5659.0,1286.0,240,0.0,Rural,308.0,N
+SYN00769,Male,Yes,0,Graduate,Yes,6971.0,0.0,360,1.0,Rural,159.0,Y
+SYN00770,Male,Yes,0,Not Graduate,No,2923.0,0.0,360,0.0,Rural,126.0,N
+SYN00771,Male,Yes,0,Graduate,Yes,2704.0,1221.0,360,1.0,Rural,135.0,N
+SYN00772,Male,Yes,0,Graduate,No,10478.0,2794.0,360,1.0,Semiurban,427.0,Y
+SYN00773,Female,No,0,Not Graduate,No,4917.0,1531.0,360,1.0,Rural,117.0,Y
+SYN00774,Male,Yes,0,Graduate,Yes,3423.0,2015.0,360,1.0,Rural,64.0,Y
+SYN00775,Female,Yes,0,Graduate,No,3427.0,0.0,180,1.0,Urban,87.0,Y
+SYN00776,Male,No,2,Not Graduate,Yes,3379.0,2992.0,360,1.0,Rural,66.0,Y
+SYN00777,Male,No,1,Graduate,Yes,3280.0,0.0,360,1.0,Rural,41.0,Y
+SYN00778,Female,No,0,Graduate,No,2461.0,5190.0,360,,Rural,236.0,N
+SYN00779,Female,No,1,Graduate,No,2208.0,1405.0,240,1.0,Rural,128.0,Y
+SYN00780,Male,No,2,Not Graduate,Yes,4241.0,0.0,300,1.0,Semiurban,67.0,Y
+SYN00781,Female,Yes,0,Graduate,No,3476.0,1393.0,240,1.0,Semiurban,174.0,Y
+SYN00782,Male,Yes,0,Graduate,No,8132.0,1759.0,360,0.0,Semiurban,428.0,N
+SYN00783,Male,Yes,0,Graduate,,5413.0,616.0,180,1.0,Rural,217.0,Y
+SYN00784,Female,Yes,0,Graduate,No,5338.0,0.0,360,1.0,Rural,200.0,Y
+SYN00785,Male,No,2,Graduate,Yes,3224.0,0.0,180,1.0,Rural,111.0,Y
+SYN00786,Female,Yes,3+,Graduate,No,4401.0,0.0,120,1.0,Rural,79.0,Y
+SYN00787,Male,Yes,0,Not Graduate,No,5600.0,0.0,360,1.0,Rural,127.0,Y
+SYN00788,Female,Yes,2,Graduate,No,6688.0,1480.0,240,0.0,Urban,353.0,N
+SYN00789,Male,Yes,0,Graduate,No,4461.0,0.0,360,1.0,Rural,148.0,Y
+SYN00790,Male,Yes,1,Graduate,No,8019.0,2869.0,360,1.0,Urban,410.0,N
+SYN00791,Male,Yes,2,Graduate,No,4694.0,1361.0,300,1.0,Semiurban,266.0,Y
+SYN00792,Male,No,0,Graduate,Yes,6949.0,0.0,240,1.0,Urban,126.0,Y
+SYN00793,Male,Yes,0,Graduate,No,3659.0,657.0,360,1.0,Semiurban,92.0,Y
+SYN00794,Male,No,1,Graduate,No,1889.0,1158.0,360,1.0,Semiurban,99.0,Y
+SYN00795,Male,No,3+,Graduate,Yes,5346.0,0.0,360,0.0,Urban,58.0,Y
+SYN00796,Male,Yes,0,Graduate,Yes,6719.0,2074.0,360,,Semiurban,264.0,Y
+SYN00797,Male,Yes,0,Graduate,No,6233.0,0.0,360,1.0,Rural,239.0,Y
+SYN00798,Female,No,0,Graduate,No,5774.0,1546.0,360,1.0,Urban,230.0,Y
+SYN00799,Female,Yes,1,Not Graduate,No,3927.0,1083.0,360,0.0,Semiurban,102.0,N
+SYN00696,Female,No,1,Graduate,No,4412.0,2249.0,180,1.0,Semiurban,267.0,Y
+SYN00667,Female,Yes,0,Graduate,No,5604.0,3130.0,360,0.0,Urban,144.0,N
+SYN00063,Female,Yes,0,Graduate,No,5217.0,531.0,360,1.0,Rural,127.0,Y
+SYN00533,Male,No,3+,Not Graduate,No,1589.0,1409.0,360,0.0,Semiurban,132.0,N
+SYN00066,Male,No,2,Not Graduate,No,3347.0,1775.0,360,1.0,Urban,124.0,Y
+SYN00621,Male,Yes,0,Graduate,No,9564.0,0.0,120,1.0,Urban,104.0,Y
+SYN00346,Female,No,0,Graduate,No,3149.0,0.0,360,1.0,Rural,114.0,Y
+SYN00490,Female,Yes,0,Graduate,Yes,2816.0,0.0,300,1.0,Semiurban,90.0,Y
+SYN00760,Female,No,2,Not Graduate,No,11807.0,0.0,360,1.0,Urban,337.0,Y
+SYN00456,Female,No,3+,Graduate,No,1567.0,0.0,360,1.0,Urban,21.0,Y
